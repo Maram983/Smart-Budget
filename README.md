@@ -22,3 +22,7 @@ Categories
 - Miscellaneous
 
 <img width="937" height="463" alt="Screenshot 2026-12-02 171042" src="https://github.com/user-attachments/assets/80c51ddf-f0bc-4ec5-9ce8-1d8c3c4c299a" />
+
+<img width="938" height="501" alt="Screenshot 2026-12-02 171056" src="https://github.com/user-attachments/assets/26305281-6d19-4c74-afa6-97fa8c2fde64" />
+
+<img width="942" height="503" alt="Screenshot 2026-12-02 171121" src="https://github.com/user-attachments/assets/2556bc9e-0f54-4d9b-8361-b1dc73ab0885" />
