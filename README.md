@@ -21,3 +21,4 @@ Categories
 - Shopping
 - Miscellaneous
 
+<img width="937" height="463" alt="Screenshot 2026-12-02 171042" src="https://github.com/user-attachments/assets/80c51ddf-f0bc-4ec5-9ce8-1d8c3c4c299a" />
