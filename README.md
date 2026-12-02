@@ -1,8 +1,8 @@
-SmartBudget - Personal Budgeting Assistant
+## SmartBudget - Personal Budgeting Assistant
 
 A comprehensive desktop application for personal budget management built with Python and tkinter.
 
- Features
+## Features
 
 Core Functionality
 - **Income Management**: Set and track monthly income
@@ -12,7 +12,7 @@ Core Functionality
 - **Smart Warnings**: Get alerts when approaching budget limits or overspending
 - **Report Generation**: Create detailed budget reports and export to text files
 
-Categories
+## Categories
 - Food
 - Transport
 - Bills
